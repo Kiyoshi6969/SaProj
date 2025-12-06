@@ -1,0 +1,19 @@
+{
+  "name": "job-posting-app",
+  "version": "1.0.0",
+  "description": "Full-stack job posting application with React frontend and MySQL backend",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm start",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\""
+  },
+  "keywords": ["react", "mysql", "crud", "job-posting"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
